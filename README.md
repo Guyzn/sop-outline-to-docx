@@ -22,7 +22,7 @@ pip install python-docx
 ## 快速开始
 
 ```python
-from docx_helpers import (Document, add_cover, add_toc, add_heading,
+from references.docx_helpers import (Document, add_cover, add_toc, add_heading,
     add_para, add_bullet, add_table, add_tip, set_normal_font)
 
 doc = Document()
